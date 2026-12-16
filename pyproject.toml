@@ -1,0 +1,20 @@
+[project]
+name = "systems-engineering-mcp"
+version = "0.1.0"
+description = "Right-sized engineering reviews for coding agents"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.29,<2", "pydantic>=2.11,<3"]
+readme = "README.md"
+
+[project.scripts]
+se-mcp = "se_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/se_mcp"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]

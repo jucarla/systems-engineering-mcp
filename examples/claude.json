@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "systems-engineering": {
+      "command": "uv",
+      "args": ["--directory", "/absolute/path/systems-engineering-mcp", "run", "--frozen", "--no-dev", "se-mcp", "--mode", "learning"]
+    }
+  }
+}
